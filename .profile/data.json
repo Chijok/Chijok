@@ -1,0 +1,225 @@
+{
+ "key": "f11f36ed",
+ "stars": 7,
+ "contributions": 97,
+ "repos": 5,
+ "followers": 1,
+ "languages": [
+  [
+   "Kotlin",
+   547616
+  ],
+  [
+   "JavaScript",
+   25793
+  ],
+  [
+   "TypeScript",
+   15743
+  ],
+  [
+   "CSS",
+   752
+  ],
+  [
+   "HTML",
+   482
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 4,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 17,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 11,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 15,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 11,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 14,
+  "longest": 14
+ },
+ "pins": [
+  {
+   "name": "SennHyperApp",
+   "url": "https://github.com/Chijok/SennHyperApp",
+   "text": "Headphones integration with your OS ecosystem",
+   "fork": false,
+   "stars": 3,
+   "language": "Kotlin",
+   "topics": [
+    "headphones",
+    "hyperos",
+    "jbl",
+    "oneui",
+    "samsung",
+    "sennheiser",
+    "sennheiser-smart-control",
+    "sony",
+    "soundcore",
+    "xiaomi"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "SennHyperApp",
+   "url": "https://github.com/Chijok/SennHyperApp",
+   "text": "Headphones integration with your OS ecosystem",
+   "fork": false,
+   "stars": 3,
+   "language": "Kotlin",
+   "topics": [
+    "headphones",
+    "hyperos",
+    "jbl",
+    "oneui",
+    "samsung",
+    "sennheiser",
+    "sennheiser-smart-control",
+    "sony",
+    "soundcore",
+    "xiaomi"
+   ]
+  },
+  {
+   "name": "Alternative-A2DP-Dashboard",
+   "url": "https://github.com/Chijok/Alternative-A2DP-Dashboard",
+   "text": "Custom unofficial GUI for A2DP driver",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "github-profile-styler",
+   "url": "https://github.com/Chijok/github-profile-styler",
+   "text": "Customizable multi-theme GitHub profile README generator with daily auto",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Bot-for-MC-1.21x",
+   "url": "https://github.com/Chijok/Bot-for-MC-1.21x",
+   "text": "This is a project of bot for Minecraft 1.21x and newer versions based on Minecraft-Protocol for JS",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Chijok",
+   "url": "https://github.com/Chijok/Chijok",
+   "text": "Config files for my GitHub profile.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "config",
+    "github-config"
+   ]
+  }
+ ]
+}
