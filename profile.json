@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "login": "Chijok",
+  "seed": "#0080F3",
+  "seedFromAvatar": false,
+  "theme": "hyperos",
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "stack",
+    "stats",
+    "links",
+    "projects",
+    "streak",
+    "wave",
+    "buttons",
+    "socials",
+    "now",
+    "about",
+    "levels",
+    "timeline",
+    "quote"
+  ],
+  "hidden": [
+    "about",
+    "socials",
+    "now",
+    "levels",
+    "quote",
+    "timeline"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "I build small useful apps.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Ukraine "
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer and designer"
+      },
+      {
+        "icon": "code",
+        "label": "Mostly frontend"
+      },
+      {
+        "icon": "palette",
+        "label": "Into mobile design systems"
+      }
+    ]
+  },
+  "now": {
+    "title": "Now",
+    "items": [
+      {
+        "icon": "rocket_launch",
+        "label": "Building",
+        "text": "github-profile-styler and a few small desktop tools"
+      },
+      {
+        "icon": "school",
+        "label": "Learning",
+        "text": "Rust and motion design"
+      },
+      {
+        "icon": "auto_stories",
+        "label": "Reading",
+        "text": "Refactoring UI"
+      },
+      {
+        "icon": "schedule",
+        "label": "Timezone",
+        "text": "UTC+2, replies in the evening"
+      }
+    ]
+  },
+  "levels": {
+    "title": "Skills",
+    "items": [
+      {
+        "icon": "code",
+        "label": "TypeScript",
+        "value": 90
+      },
+      {
+        "icon": "palette",
+        "label": "Design systems",
+        "value": 80
+      },
+      {
+        "icon": "terminal",
+        "label": "Rust",
+        "value": 55
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Timeline",
+    "items": [
+      {
+        "meta": "2026",
+        "label": "github-profile-styler",
+        "text": "Open-source profile generator with mobile OS themes."
+      },
+      {
+        "meta": "2024",
+        "label": "Frontend in a product team",
+        "text": "Design systems and interfaces used by thousands."
+      },
+      {
+        "meta": "2021",
+        "label": "First public project",
+        "text": "A small tool that grew into a habit of shipping."
+      }
+    ]
+  },
+  "links": {
+    "title": "Writing",
+    "items": [
+      {
+        "meta": "2027",
+        "label": "Build and publish Open A2DP driver for Windows",
+        "url": ""
+      },
+      {
+        "meta": "2026",
+        "label": "Support for more headphones models in SennHyperApp",
+        "url": "https://github.com/Chijok/SennHyperApp"
+      }
+    ]
+  },
+  "quote": {
+    "text": "Make it work, make it right, make it fast.",
+    "author": "Kent Beck"
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:opencode",
+            "label": "Opencode"
+          },
+          {
+            "icon": "brand:googlegemini",
+            "label": "Antigravity "
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "SennHyperApp",
+      "Alternative-A2DP-Dashboard",
+      "github-profile-styler",
+      "Bot-for-MC-1.21x"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}
