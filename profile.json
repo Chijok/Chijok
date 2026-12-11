@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "Chijok",
-  "seed": "#0080F3",
+  "seed": "#5B9FF8",
   "seedFromAvatar": false,
-  "theme": "hyperos",
+  "theme": "oneui",
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
