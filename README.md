@@ -19,6 +19,6 @@
 
 <a href="https://github.com/Chijok?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>
 
-<a href="https://peshk0v.github.io/persona-gh/?from=Chijok"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with persona-gh"></picture></a>
+<a href="https://chijok.github.io/github-profile-styler/?from=Chijok"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with github-profile-styler"></picture></a>
 
 </div>
