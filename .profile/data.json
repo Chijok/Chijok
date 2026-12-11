@@ -1,29 +1,29 @@
 {
- "key": "6276931d",
+ "key": "f11754ef",
  "stars": 7,
- "contributions": 100,
- "repos": 6,
+ "contributions": 99,
+ "repos": 5,
  "followers": 1,
  "languages": [
-  [
-   "JavaScript",
-   878475
-  ],
   [
    "Kotlin",
    547616
   ],
   [
+   "JavaScript",
+   25793
+  ],
+  [
    "TypeScript",
-   506922
+   15743
   ],
   [
    "CSS",
-   80128
+   752
   ],
   [
    "HTML",
-   1546
+   482
   ]
  ],
  "days": [
@@ -128,7 +128,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 3,
     "day": 11,
     "today": true
    },
@@ -206,15 +206,6 @@
    "text": "This is a project of bot for Minecraft 1.21x and newer versions based on Minecraft-Protocol for JS",
    "fork": false,
    "stars": 1,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "github-profile-styler-auth",
-   "url": "https://github.com/Chijok/github-profile-styler-auth",
-   "text": "",
-   "fork": false,
-   "stars": 0,
    "language": "JavaScript",
    "topics": []
   },
