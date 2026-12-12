@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "Chijok",
-  "seed": "#5B9FF8",
+  "seed": "#0080F3",
   "seedFromAvatar": false,
-  "theme": "liquid-glass",
+  "theme": "hyperos",
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
@@ -26,12 +26,10 @@
   "hidden": [
     "about",
     "socials",
-    "now",
     "levels",
     "quote",
     "timeline",
-    "links",
-    "streak"
+    "now"
   ],
   "hero": {
     "greeting": "Hi, I'm",
