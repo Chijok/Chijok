@@ -1,13 +1,21 @@
 {
- "key": "a6cb5ac5",
- "stars": 7,
- "contributions": 109,
- "repos": 5,
+ "key": "8ea83489",
+ "stars": 8,
+ "contributions": 114,
+ "repos": 6,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
    761270
+  ],
+  [
+   "Rust",
+   197273
+  ],
+  [
+   "C++",
+   75580
   ],
   [
    "JavaScript",
@@ -18,12 +26,12 @@
    15743
   ],
   [
-   "CSS",
-   752
+   "C",
+   4880
   ],
   [
-   "HTML",
-   482
+   "CSS",
+   752
   ]
  ],
  "days": [
@@ -128,19 +136,19 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 18,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 19,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 15
  },
  "pins": [
@@ -202,6 +210,15 @@
    "fork": true,
    "stars": 2,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Open-A2DP",
+   "url": "https://github.com/Chijok/Open-A2DP",
+   "text": "Bluetooth driver for Windows and Linux with advanced codec support",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
    "topics": []
   },
   {
