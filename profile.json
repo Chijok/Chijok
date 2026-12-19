@@ -132,7 +132,7 @@
       {
         "meta": "2027",
         "label": "Build and publish Open A2DP driver for Windows",
-        "url": ""
+        "url": "https://github.com/Chijok/Open-A2DP"
       },
       {
         "meta": "2026",
@@ -192,11 +192,15 @@
     "source": "manual",
     "repos": [
       "SennHyperApp",
-      "Alternative-A2DP-Dashboard",
+      "Open-A2DP",
       "github-profile-styler",
       "Bot-for-MC-1.21x"
     ],
-    "overrides": {},
+    "overrides": {
+      "Open-A2DP": {
+        "icon": "brand:qualcomm"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
