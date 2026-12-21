@@ -1,7 +1,7 @@
 {
- "key": "fcbc08bf",
+ "key": "eebcee1",
  "stars": 8,
- "contributions": 115,
+ "contributions": 116,
  "repos": 6,
  "followers": 1,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "Rust",
-   197273
+   229698
   ],
   [
    "C++",
@@ -27,7 +27,7 @@
   ],
   [
    "C",
-   4880
+   7354
   ],
   [
    "CSS",
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 1,
+    "c": 2,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
