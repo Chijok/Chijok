@@ -1,8 +1,8 @@
 {
- "key": "f3e48f29",
- "stars": 8,
- "contributions": 213,
- "repos": 6,
+ "key": "c139121b",
+ "stars": 9,
+ "contributions": 215,
+ "repos": 7,
  "followers": 1,
  "languages": [
   [
@@ -12,6 +12,10 @@
   [
    "Rust",
    229698
+  ],
+  [
+   "Python",
+   151248
   ],
   [
    "C++",
@@ -28,50 +32,9 @@
   [
    "C",
    7354
-  ],
-  [
-   "CSS",
-   752
   ]
  ],
  "days": [
-  [
-   {
-    "c": 11,
-    "day": 6,
-    "today": false
-   },
-   {
-    "c": 6,
-    "day": 7,
-    "today": false
-   },
-   {
-    "c": 15,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 8,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 7,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 22,
-    "day": 12,
-    "today": false
-   }
-  ],
   [
    {
     "c": 1,
@@ -141,14 +104,27 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 26,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 26
  },
  "pins": [
@@ -217,7 +193,7 @@
    "url": "https://github.com/Chijok/Open-A2DP",
    "text": "Bluetooth driver for Windows and Linux with advanced codec support",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Rust",
    "topics": []
   },
@@ -228,6 +204,15 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "privacy-window-hide",
+   "url": "https://github.com/Chijok/privacy-window-hide",
+   "text": "Hide your privacy information from screen demonstration and livestream",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
    "topics": []
   },
   {
